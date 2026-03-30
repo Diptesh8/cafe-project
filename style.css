@@ -1,0 +1,161 @@
+  /* color classes */
+
+.white{
+    color: antiquewhite;
+}
+body{
+    background-image: url(./images/background-4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.head{
+    text-align: center;
+    padding: 0px;
+}
+.main-head{
+    color:rgb(255, 91, 31);
+    font-weight: 600;
+    font-size: 30px;
+}
+.sec-head{
+     font-weight: 600;
+    font-size: 30px;
+    margin-top: 0px;
+}
+.description{
+    color: rgb(150, 148, 148);
+    font-size: 20px;
+}
+.menu{
+   color:rgb(255, 91, 31);
+    font-weight: 600;
+    font-size: 30px; 
+}
+/* main section work */
+
+.father{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 30px;
+}
+.food{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 500px;
+}
+/* .image{
+    height: 400px;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+} */
+
+.menu-imge{
+    height: 400px;
+    width:100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.food-name{
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0px;
+}
+.price{
+    font-size: 40px;
+    font-weight: bold;
+   color:rgb(241, 96, 43);
+   margin: 0px;
+}
+button{
+    height: 50px;
+    width: 50px;
+    border-radius: 8px;
+}
+span{
+    font-weight: 600;
+    font-size: 40px;
+}
+input[type="checkbox"] {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+.btn-sec{
+    display: flex;
+    align-items: center;
+}
+
+.total-order{
+    display: flex;
+    justify-content: flex-end;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+/* btn section */
+
+.btn-father{
+   display: flex;
+   justify-content: space-around;
+   gap: 20px;
+}
+.btn-1{
+    width: 700px;
+    height: 100px;
+    background-color: rgb(123, 123, 255);
+    color: aliceblue;
+    font-weight: 700;
+    font-size: 40px;
+      border: none;
+}
+.btn-2{
+    width: 700px;
+    height: 100px;
+    background-color:rgb(241, 96, 43);
+    color: aliceblue;
+     font-weight: 700;
+    font-size: 40px;
+    border: none;
+}
+.foot-description{
+    font-size: 20px;
+    font-weight: 600;
+    text-align: center;
+}
+@media screen and (max-width:576px){
+    .father{
+        flex-direction: column;
+    }
+    .food{
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+    }
+    .total-order{
+        justify-content: center;
+    }
+    .btn-father{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .btn-1{
+        width: 100%;
+    }
+    .btn-2{
+        width: 100%;
+    }
+}
+
+@media screen and (min-width:576px) and (max-width:992px){
+    .father{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .btn-father{
+        gap: 15px;
+    }
+}
